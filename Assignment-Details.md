@@ -2,7 +2,7 @@
 Create build & deployment pipeline for simple web app.
 
 ## Tasks
-1. [Machine setup](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-details#task-1---express-api) 
+1. [Machine setup](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-details#task-1---machine-setup) 
 2. [Web server setup](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-details#task-2---web-server-setup)
 3. [Setup of build server](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-details#task-3---setup-of-build-server)
 4. [Build pipeline setup](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-details#task-4---build-pipeline-setup)
