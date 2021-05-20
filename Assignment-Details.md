@@ -50,11 +50,15 @@ Task is completed when you have working pipeline that creates necessary artifact
 [to the top](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-details#intro)
 
 ### Task 5 - Deployment setup
-Put here description...
+After you have successfully created build pipeline you need to implement app deployment. This can be done in three ways:
+
+**A:** manually copy artifacts on web server
+**B:** create script to deploy artifacts
+**C:** use some automatic deployment tool
 
 **NOTE**
 
-Put here notes if necessary...
+We prefer that you use some deployment tool for this task. We at WaySeven use Octopus for automatic deployment.
 
 [to the top](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-details#intro)
 
