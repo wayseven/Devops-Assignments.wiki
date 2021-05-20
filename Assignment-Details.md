@@ -1,5 +1,5 @@
 # Intro
-Create build & deployment pipeline for simple web app.
+Create build & deployment pipeline for simple .NET Core 3.1 web app.
 
 ## Tasks
 1. [Machine setup](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-details#task-1---machine-setup) 
@@ -9,20 +9,20 @@ Create build & deployment pipeline for simple web app.
 5. [Deployment setup](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-details#task-5---deployment-setup)
 
 ### Task 1 - Machine setup
-Put here description...
+AS DevOps engineer in this task you need to setup your working machine on cloud or some public provider. You can resolve this task on two ways:
 
-**NOTE**
-
-Put here notes if necessary...
+**A:** If you are familiar with Windows administration you can ask WaySeven and we will give you access to machine with Windows OS.  
+**B:** If you prefer some other OS you can setup working machine of your choice.
 
 [to the top](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-details#intro)
 
 ### Task 2 - Web server setup
-Put here description...
+If you have chosen option **A** from Task #1, you will need to install IIS feature on Windows OS to support .NET Core test app.
+If you have chosen option **B** from Task #1, install web server based on OS you prefer and prepare strategy how to host .NET Core app.
 
 **NOTE**
 
-Put here notes if necessary...
+https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/?view=aspnetcore-3.1
 
 [to the top](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-details#intro)
 
