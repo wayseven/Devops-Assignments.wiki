@@ -54,7 +54,7 @@ Put here notes if necessary...
 [to the top](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-details#intro)
 
 ## Testing
-WaySeven should be able to open example web app address that you provide to us after app deployment and test web app.
+WaySeven should be able to open and test example web app address that you provide to us after app deployment is finished.
 
 
 ## License 
