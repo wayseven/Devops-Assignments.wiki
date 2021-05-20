@@ -9,7 +9,7 @@ Create build & deployment pipeline for simple .NET Core 3.1 web app.
 5. [Deployment setup](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-details#task-5---deployment-setup)
 
 ### Task 1 - Machine setup
-AS DevOps engineer in this task you need to setup your working machine on cloud or some public provider. You can resolve this task on two ways:
+As DevOps engineer in this task you need to setup your working machine on cloud or some public provider. You can resolve this task on two ways:
 
 **A:** If you are familiar with Windows administration you can ask WaySeven and we will give you access to machine with Windows OS.  
 **B:** If you prefer some other OS you can setup working machine of your choice.
