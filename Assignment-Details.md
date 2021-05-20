@@ -18,6 +18,7 @@ AS DevOps engineer in this task you need to setup your working machine on cloud 
 
 ### Task 2 - Web server setup
 If you have chosen option **A** from Task #1, you will need to install IIS feature on Windows OS to support .NET Core test app.
+
 If you have chosen option **B** from Task #1, install web server based on OS you prefer and prepare strategy how to host .NET Core app.
 
 **NOTE**
@@ -27,20 +28,24 @@ https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/?view=aspnetcore-3.
 [to the top](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-details#intro)
 
 ### Task 3 - Setup of build server
-Put here description...
+In this task you need to setup build server which is able to build .NET apps. You can use same machine.
 
 **NOTE**
 
-Put here notes if necessary...
+In WaySeven we prefer to use TeamCity as build server.
 
 [to the top](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-details#intro)
 
 ### Task 4 - Build pipeline setup
-Put here description...
+In this task you need to setup simple build pipeline which contains at least following steps:
+* step for restoring Nugget packages
+* step for application build
+
+If you need some additional steps to complete your work feel free to implement them.  
 
 **NOTE**
 
-Put here notes if necessary...
+Task is completed when you have working pipeline that creates necessary artifacts ready for app deployment.
 
 [to the top](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-details#intro)
 
