@@ -52,9 +52,9 @@ Task is completed when you have working pipeline that creates necessary artifact
 ### Task 5 - Deployment setup
 After you have successfully created build pipeline you need to implement app deployment. This can be done in three ways:
 
-**A:** manually copy artifacts on web server
-**B:** create script to deploy artifacts
-**C:** use some automatic deployment tool
+***A:** manually copy artifacts on web server
+***B:** create script to deploy artifacts
+***C:** use some automatic deployment tool
 
 **NOTE**
 
