@@ -5,10 +5,4 @@ All individual tasks are designed in a manner that you can show the knowledge an
 You don't need to complete all tasks, but the ones you complete will be a base for the technical interview
 Note: At W7 we prefer Microsoft technologies and TeamCity/Octopus for CI/CD on the majority of our projects
 
-# How to approach after you receive the invitation
-Give a rough estimate for items and communicate it via email
-Create a separate repository or work on the existing one
-Resolve the tasks (separate commit for each task)
-Deliver code base or provide us with access to the repository for review
-
 ## [Assignment details](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-Details)
