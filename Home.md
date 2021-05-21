@@ -1,5 +1,5 @@
 # General notes for candidates
-technologies
+- You are free to choose the desired framework, tools, and technologies
 - Invest as much time as you feel is appropriate, but submit whatever is done in 5 days after receiving this assignment
 - Please give us your best estimate (guesstimate) on the effort needed to complete the task(s) in 1 day after receiving this assignment
 - All individual tasks are designed in a manner that you can show the knowledge and skill level regarding the different aspect or problem type
