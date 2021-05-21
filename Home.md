@@ -4,5 +4,5 @@
 - Please give us your best estimate (guesstimate) on the effort needed to complete the task(s) in 1 day after receiving this assignment (send it to support@wayseven.com)
 - All individual tasks are designed in a manner that you can show the knowledge and skill level regarding the different aspect or problem type
 - You don't need to complete all tasks, but the ones you complete will be a base for the technical interview
-- At W7 we prefer Microsoft technologies and TeamCity/Octopus for CI/CD on the majority of our projects
+- At W7, we prefer Microsoft technologies and TeamCity/Octopus for CI/CD on the majority of our projects
 ## [Assignment details](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-Details)
