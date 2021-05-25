@@ -1,5 +1,5 @@
 # Intro
-Create build & deployment pipeline for simple .NET Core 3.1 [web app](https://github.com/wayseven/Devops-Assignments).
+Create build & deployment pipeline for [simple .NET Core 3.1 web app](https://github.com/wayseven/Devops-Assignments).
 
 ## Tasks
 1. [Machine setup](https://github.com/wayseven/Devops-Assignments/wiki/Assignment-details#task-1---machine-setup) 
